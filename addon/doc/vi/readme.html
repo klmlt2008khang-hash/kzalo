@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>kZalo v5.0.0 — Tài Liệu Hướng Dẫn Chính Thức &amp; Chứng Nhận Bản Quyền (NVDA 2026.3.2+)</title>
+<style>
+  body {
+    font-family: "Segoe UI", system-ui, Arial, sans-serif;
+    line-height: 1.65;
+    max-width: 920px;
+    margin: 28px auto;
+    padding: 0 20px 48px;
+    color: #0f172a;
+    background: #f8fafc;
+  }
+  .doc-container {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+    padding: 32px 36px;
+    box-shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+  }
+  h1 {
+    color: #0050c8;
+    font-size: 1.85rem;
+    margin-top: 0;
+    border-bottom: 3px solid #0068ff;
+    padding-bottom: 12px;
+  }
+  h2 {
+    color: #0f4c81;
+    font-size: 1.32rem;
+    margin-top: 28px;
+    border-left: 4px solid #0068ff;
+    padding-left: 10px;
+  }
+  .founder-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #fffafa;
+    border: 1.5px solid #fecaca;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 22px 0;
+  }
+  .founder-text {
+    flex: 1;
+    min-width: 260px;
+  }
+  .founder-text h3 {
+    margin: 0 0 8px 0;
+    color: #991b1b;
+    font-size: 1.2rem;
+  }
+  .founder-text p {
+    margin: 6px 0;
+  }
+  .seal-svg {
+    width: 148px;
+    height: 148px;
+    flex-shrink: 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 24px;
+  }
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #eff6ff;
+    color: #1e3a8a;
+    font-weight: 700;
+  }
+  kbd {
+    background: #f1f5f9;
+    border: 1px solid #94a3b8;
+    padding: 2px 7px;
+    border-radius: 5px;
+    font-family: Consolas, monospace;
+    font-size: 0.92em;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+<div class="doc-container">
+  <h1>kZalo v5.0.0 — Giải Pháp Trợ Năng Zalo Toàn Diện Cho NVDA (2019.3 – 2026.3.2+)</h1>
+  <p><strong>kZalo v5.0.0</strong> là bộ công cụ mở rộng chuyên sâu dành cho trình đọc màn hình NVDA trên Windows, giúp người khiếm thị điều khiển Zalo PC và Zalo Web nhanh chóng, đọc tin nhắn đã bị thu hồi của cả đối phương lẫn bản thân, cá nhân hóa nhạc chuông cuộc gọi đến, sử dụng đồng thời 1 tài khoản Zalo hai chiều trên nhiều thiết bị trong mạng nội bộ và gửi tệp dung lượng lớn lên tới <strong>2GB</strong> (vượt mốc giới hạn 100MB mặc định của Zalo).</p>
+
+  <section class="founder-box" aria-label="Giới thiệu Nhà sáng lập Nguyễn Văn Khang và Dấu đỏ Bản quyền">
+    <div class="founder-text">
+      <h3>Giới Thiệu Nhà Sáng Lập &amp; Chứng Nhận Bản Quyền</h3>
+      <p><strong>Nhà sáng lập &amp; Tác giả phát triển:</strong> Ông <strong>Nguyễn Văn Khang</strong> — Sáng lập viên <strong>KIT Technology</strong>.</p>
+      <p>Với tâm huyết xây dựng hệ sinh thái phần mềm trợ năng độc lập, miễn phí phụ thuộc ngoài và tối ưu tốc độ phản hồi cho cộng đồng người khiếm thị Việt Nam, nhà sáng lập <strong>Nguyễn Văn Khang</strong> đã kiến tạo dòng sản phẩm <strong>kZalo</strong> từ các phiên bản đầu tiên đến thế hệ <strong>v5.0.0</strong> đa luồng hiện đại.</p>
+      <p><strong>Liên hệ hỗ trợ kỹ thuật &amp; Bản quyền:</strong> <code>k90421173@gmail.com</code> — Bản quyền thuộc về <strong>Nguyễn Văn Khang (KIT Technology)</strong>, được xác thực bởi con dấu đỏ bản quyền chính thức bên cạnh.</p>
+    </div>
+    <svg viewBox="0 0 200 200" class="seal-svg" role="img" aria-label="Con dấu đỏ bản quyền chính thức của Nhà sáng lập Nguyễn Văn Khang - KIT Technology">
+          <defs>
+            <path id="sealArcTop" d="M 32,100 A 68,68 0 1,1 168,100" />
+            <path id="sealArcBot" d="M 24,100 A 76,76 0 0,0 176,100" />
+          </defs>
+          <g transform="rotate(-6 100 100)" fill="none" stroke="#c81e1e">
+            <circle cx="100" cy="100" r="92" stroke-width="4.8"/>
+            <circle cx="100" cy="100" r="85" stroke-width="1.5" stroke-dasharray="5 2.5"/>
+            <circle cx="100" cy="100" r="54" stroke-width="2.2"/>
+            <text fill="#c81e1e" stroke="none" font-size="10.2" font-weight="800">
+              <textPath href="#sealArcTop" startOffset="50%" text-anchor="middle">CHỨNG NHẬN BẢN QUYỀN • KIT TECH</textPath>
+            </text>
+            <text fill="#c81e1e" stroke="none" font-size="10.2" font-weight="800">
+              <textPath href="#sealArcBot" startOffset="50%" text-anchor="middle">★ SÁNG LẬP: NGUYỄN VĂN KHANG ★</textPath>
+            </text>
+            <rect x="38" y="81" width="124" height="38" rx="5" fill="#fff5f5" stroke="#c81e1e" stroke-width="2.3"/>
+            <text x="100" y="97" fill="#c81e1e" stroke="none" font-size="11.2" font-weight="900" text-anchor="middle">BẢN QUYỀN ĐỎ</text>
+            <text x="100" y="111" fill="#c81e1e" stroke="none" font-size="8.8" font-weight="800" text-anchor="middle">KZALO v5.0 SEAL</text>
+          </g>
+        </svg>
+  </section>
+
+  <h2>1. Bảng Hệ Thống Phím Tắt Toàn Diện</h2>
+  <p>Nhấn <kbd>NVDA + J</kbd> (hoặc <kbd>NVDA + Alt + J</kbd>) để vào chế độ phím đơn, sau đó nhấn 1 phím chữ cái bên dưới (hoặc dùng tổ hợp phím trực tiếp):</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Phím tắt</th>
+        <th>Chức năng chi tiết</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><kbd>NVDA + J</kbd> rồi <kbd>R</kbd> *(hoặc <kbd>NVDA + Alt + R</kbd>)*</td><td>Đọc ngay nội dung gốc, tên người gửi và giờ gửi của tin nhắn đã thu hồi (hỗ trợ cả tin của đối phương và của bạn). Nhấn đúp trong 1.5 giây để sao chép.</td></tr>
+      <tr><td><kbd>NVDA + J</kbd> rồi <kbd>L</kbd> *(hoặc <kbd>NVDA + Alt + L</kbd>)*</td><td>Mở hộp thoại <strong>Danh sách tin nhắn chống thu hồi</strong> (lọc theo hội thoại, tìm kiếm, quét lại, sao chép).</td></tr>
+      <tr><td><kbd>NVDA + J</kbd> rồi <kbd>F</kbd> *(hoặc <kbd>NVDA + Alt + F</kbd>)*</td><td>Mở hộp thoại chọn và <strong>gửi tệp lớn lên tới 2GB</strong> vào hội thoại Zalo đang mở (tự động gửi thẳng nếu &le; 100MB, hoặc tự chia nhỏ 95MB/phần kèm tệp ghép <code>.bat</code> nếu &gt; 100MB).</td></tr>
+      <tr><td><kbd>NVDA + J</kbd> rồi <kbd>B</kbd> *(hoặc <kbd>NVDA + Alt + B</kbd>)*</td><td>Bật nhanh / Đọc địa chỉ và mã PIN của <strong>Cầu nối Multi-Device</strong>, đồng thời chép liên kết <code>http://&lt;IP-LAN&gt;:8765</code> vào Clipboard.</td></tr>
+      <tr><td><kbd>NVDA + J</kbd> rồi <kbd>O</kbd> *(hoặc <kbd>NVDA + Alt + O</kbd>)*</td><td>Mở nhanh bảng <strong>Cài đặt kZalo</strong> trong NVDA Settings.</td></tr>
+      <tr><td><kbd>NVDA + J</kbd> rồi <kbd>S</kbd></td><td>Quét tức thì hội thoại hiện tại và danh sách hội thoại bên trái vào kho lưu trữ.</td></tr>
+      <tr><td><kbd>NVDA + J</kbd> rồi <kbd>I</kbd> / <kbd>Enter</kbd></td><td>Mở <strong>Bảng Thêm</strong> của tin nhắn và dùng Mũi tên Lên/Xuống để chọn thao tác.</td></tr>
+      <tr><td><kbd>NVDA + J</kbd> rồi <kbd>U</kbd></td><td>Thu hồi nhanh tin nhắn của bạn đang đứng chỉ bằng 1 bước.</td></tr>
+      <tr><td><kbd>NVDA + J</kbd> rồi <kbd>A / E / C / V / M / W</kbd></td><td>Nhận cuộc gọi (ngắt chuông ngay) / Kết thúc hoặc từ chối / Gọi thoại / Gọi Video-Camera / Bật tắt Mic / Vào ô nhập tin nhắn.</td></tr>
+      <tr><td><kbd>NVDA + J</kbd> rồi <kbd>H</kbd> / <kbd>Esc</kbd></td><td>Nghe đọc hướng dẫn phím tắt / Thoát chế độ phím đơn.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. Hướng Dẫn Nhạc Chuông Cuộc Gọi Đến Tùy Chỉnh</h2>
+  <ul>
+    <li>Mở <strong>NVDA → Tùy chọn → Cài đặt → kZalo</strong> (hoặc nhấn <kbd>NVDA + Alt + O</kbd>).</li>
+    <li>Đánh dấu chọn <strong>Bật nhạc chuông tùy chỉnh khi có cuộc gọi đến Zalo</strong>, bấm <strong>Chọn file nhạc chuông...</strong> để chọn tệp <code>.mp3</code> hoặc <code>.wav</code> trên máy tính, chỉnh thanh trượt âm lượng (<code>0% – 100%</code>) và bấm <strong>Nghe thử</strong>.</li>
+    <li>Khi có cuộc gọi Zalo đến, kZalo tự động phát bản nhạc đã chọn trên luồng phụ và <strong>dừng chuông ngay lập tức</strong> khi bạn nhận cuộc gọi, từ chối hoặc đóng cửa sổ gọi.</li>
+  </ul>
+
+  <h2>3. Cầu Nối Multi-Device Hai Chiều &amp; Gửi Tệp Lớn 2GB</h2>
+  <ul>
+    <li><strong>Đăng nhập 1 tài khoản Zalo sử dụng đồng thời trên nhiều thiết bị:</strong> Bật Cầu nối Web trong Cài đặt kZalo và đặt mã PIN bảo mật. Trên điện thoại (iOS/Android) hoặc các máy tính phụ cùng mạng Wi-Fi/LAN, mở trình duyệt truy cập <code>http://&lt;IP-máy-chính&gt;:8765</code>, nhập mã PIN để xem tin nhắn thời gian thực (kể cả tin bị thu hồi) mà không làm đăng xuất Zalo trên máy chính.</li>
+    <li><strong>Nhắn tin hai chiều mượt mà:</strong> Nhập nội dung vào khung soạn thảo dưới mỗi hội thoại trên Web, nhấn <kbd>Enter</kbd> để gửi nhanh (<kbd>Shift + Enter</kbd> xuống dòng). Hệ thống tự xếp hàng tuần tự, bảo toàn nguyên vẹn Clipboard của người dùng máy chính và giữ tiêu điểm chuẩn trợ năng cho NVDA, VoiceOver, TalkBack.</li>
+    <li><strong>Gửi tệp lớn lên tới 2GB (Auto-Split 95MB):</strong> Chọn tệp qua phím <kbd>NVDA + Alt + F</kbd> hoặc nút <strong>Gửi tệp &le; 2GB</strong> trên giao diện Web. Với tệp lớn hơn 100MB, kZalo tự động cắt thành các phần <code>95MB</code> (<code>TenFile.part001</code>, <code>TenFile.part002</code>...) kèm tệp ghép tự động <code>Ghep_File_TenFile.bat</code> gửi lần lượt vào Zalo và tự dọn sạch bộ nhớ tạm. Người nhận chỉ cần tải các phần về cùng một thư mục và chạy tệp <code>.bat</code> để ghép lại nguyên vẹn 100%.</li>
+  </ul>
+</div>
+</body>
+</html>
